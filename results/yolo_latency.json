@@ -1,0 +1,50 @@
+{
+ "E0": {
+  "median_ms": 26.962850002746563,
+  "mean_ms": 27.17618964019133,
+  "p95_ms": 28.84698999405373,
+  "n_images": 74,
+  "repeats": 3,
+  "protocol": "batch 1, original PNG read from disk, warm-up 5, CUDA sync, includes NMS + rescale"
+ },
+ "E1": {
+  "median_ms": 37.348000005295034,
+  "mean_ms": 36.17953918971276,
+  "p95_ms": 39.51571998986765,
+  "n_images": 74,
+  "repeats": 3,
+  "protocol": "batch 1, original PNG read from disk, warm-up 5, CUDA sync, includes NMS + rescale"
+ },
+ "E1_b4": {
+  "median_ms": 37.582899996777996,
+  "mean_ms": 35.417663513054556,
+  "p95_ms": 40.132225004344946,
+  "n_images": 74,
+  "repeats": 3,
+  "protocol": "batch 1, original PNG read from disk, warm-up 5, CUDA sync, includes NMS + rescale"
+ },
+ "E2": {
+  "median_ms": 35.0585999985924,
+  "mean_ms": 34.37701981982189,
+  "p95_ms": 37.779545004013926,
+  "n_images": 74,
+  "repeats": 3,
+  "protocol": "batch 1, original PNG read from disk, warm-up 5, CUDA sync, includes NMS + rescale"
+ },
+ "E3": {
+  "median_ms": 38.837749998492654,
+  "mean_ms": 38.769516216259056,
+  "p95_ms": 40.54632499901345,
+  "n_images": 74,
+  "repeats": 3,
+  "protocol": "batch 1, original PNG read from disk, warm-up 5, CUDA sync, includes NMS + rescale"
+ },
+ "E4": {
+  "median_ms": 41.0951500016381,
+  "mean_ms": 41.216813963704205,
+  "p95_ms": 42.9547099978663,
+  "n_images": 74,
+  "repeats": 3,
+  "protocol": "batch 1, original PNG read from disk, warm-up 5, CUDA sync, includes NMS + rescale"
+ }
+}

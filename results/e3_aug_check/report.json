@@ -1,0 +1,22 @@
+{
+ "train_samples": 300,
+ "albumentations_in_train": [
+  "RandomGamma(p=0.3, gamma_limit=(60.0, 140.0))",
+  "GaussianBlur(p=0.1, blur_limit=(3, 3), sigma_limit=(0.3, 1.0))"
+ ],
+ "albumentations_step": {
+  "calls": 300,
+  "image_changed": 96
+ },
+ "single_transform_fire_rate_500_trials": {
+  "RandomGamma": 0.312,
+  "GaussianBlur": 0.11
+ },
+ "mosaic_p": 1.0,
+ "rotation_degrees": 10.0,
+ "translate": 0.1,
+ "scale": 0.5,
+ "val_has_albumentations": false,
+ "val_has_mosaic": false,
+ "val_transforms": "Compose(<ultralytics.data.augment.LetterBox object at 0x00000169B002A1E0>, <ultralytics.data.augment.Format object at 0x00000169B13A3E90>)"
+}
