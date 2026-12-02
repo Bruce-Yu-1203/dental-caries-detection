@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment / secrets
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+kaggle.json
+
+# Datasets (large; keep folder structure only)
+data/**
+!data/**/
+!data/**/.gitkeep
+
+# Model weights and training outputs
+weights/**
+!weights/.gitkeep
+runs/**
+!runs/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.h5
+*.safetensors
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
